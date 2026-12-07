@@ -1,0 +1,24 @@
+# Cooper Station
+
+> Public research radar and daily honeypot sensor posts on attacks against AI tools (exposed Ollama/LLMjacking, MCP servers, Flowise/Langflow, Docker API). By Sunny Raghvendra Singh, independent blue-team researcher, Dehradun, India.
+
+## Radar
+- [Radar index](https://github.com/beartester34/cooper-station/blob/main/radar/README.md): all items, newest first
+- [Exposed Ollama and LLMjacking](https://github.com/beartester34/cooper-station/blob/main/radar/topics/ollama-llmjacking.md): Stolen or open model servers: who finds them and what they do with them.
+- [MCP security](https://github.com/beartester34/cooper-station/blob/main/radar/topics/mcp.md): Model Context Protocol servers exposed on the internet, malicious servers, scanning.
+- [Flowise and Langflow](https://github.com/beartester34/cooper-station/blob/main/radar/topics/flowise-langflow.md): Attacks on low-code AI app builders.
+- [Docker API](https://github.com/beartester34/cooper-station/blob/main/radar/topics/docker-api.md): Open Docker Engine APIs and what attackers deploy through them.
+- [Honeypots and datasets](https://github.com/beartester34/cooper-station/blob/main/radar/topics/honeypots.md): Honeypot studies and open datasets on attacks against AI services.
+- [AI infrastructure](https://github.com/beartester34/cooper-station/blob/main/radar/topics/ai-infra.md): vLLM, LiteLLM, Open WebUI and other AI serving stacks.
+
+## Sensors
+- [About the sensors](https://github.com/beartester34/cooper-station/blob/main/sensors/README.md): what the honeypot runs and how posts are made
+
+## Data
+- [Bear Builds Honeynet dataset on Zenodo](https://doi.org/10.5281/zenodo.24705488): 372 days, CC BY 4.0
+- [Honeypot repo](https://github.com/beartester34/bearbuilds-honeynet)
+
+## Optional
+- [Radar data as JSON lines](https://github.com/beartester34/cooper-station/blob/main/data/radar.jsonl)
+
+Context.dev provides my API credits through its ambassador program.
