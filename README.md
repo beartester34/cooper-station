@@ -1,15 +1,24 @@
 # Cooper Station
 
-**What attackers actually do to AI tools, in one place.**
+**What attackers actually do to AI tools, measured and explained.**
 
-One client sent the same question to our fake Ollama server **6,733 times** between 6 and 18 November 2026: *"What is the capital of France? Answer with one word only."* It wasn't chatting. It was checking whether the server was a real model or a trap.
+## Flagship: what strangers do when they find an open AI server
 
-That's the kind of thing this repo tracks:
+We ran six fake AI services on one internet-facing server (Ollama, vLLM, LiteLLM, LM Studio, Open WebUI, MCP). **1,572 sources** sent **112,381 requests**. Only **47** ever sent a prompt, and **43** of those sent nothing but tests, like *"What is the capital of France? Answer with one word only."* One client asked that question 6,733 times in about two weeks.
 
-- **[Radar](radar/README.md)**: every useful public paper, company report and dataset on attacks against AI tools (exposed Ollama and LLMjacking, MCP servers, Flowise and Langflow, the Docker API), summarised in a few lines with the key number and a link to the original.
-- **[Sensors](sensors/README.md)**: short posts from our own honeypot, which runs fake AI services on the open internet and records what comes in.
+![What 1,572 sources did on six fake AI servers](investigations/open-ai-server/chart.svg)
 
-## Topics
+```bash
+cd investigations/open-ai-server && python3 reproduce.py --check   # rebuild the counts from the published tables
+python3 check_my_ai_server.py --i-own-this your.server.example     # is YOUR server open?
+```
+
+One server and one IP, so read it as one view of the internet, not a census. **[Read the investigation →](investigations/open-ai-server/README.md)**
+
+## Also here
+
+- **[Radar](radar/README.md)**: published research on attacks against AI tools (exposed Ollama and LLMjacking, MCP servers, Flowise and Langflow, the Docker API), each summarised in a few lines with its key number and a link to the original.
+- **[Sensors](sensors/README.md)**: notes from our own honeypot when it sees something new.
 
 | Topic | What's in it |
 |---|---|
@@ -22,18 +31,19 @@ That's the kind of thing this repo tracks:
 
 ## Our own data
 
-- **Dataset:** [Bear Builds Honeynet on Zenodo](https://doi.org/10.5281/zenodo.24705488): 372 days of traffic to one internet-facing server, 9.8M events, 58k source IPs, with AI and developer-tool traps since late October 2026. CC BY 4.0.
-- **Write-up:** [Flowise x-request-from header sprayed without a session](https://github.com/beartester34/bearbuilds-honeynet/blob/main/docs/articles/flowise-x-request-from.md).
+- **This investigation:** [`investigations/open-ai-server/data`](investigations/open-ai-server/data/DATA.md), aggregate request counts (per day, and per source without dates), no IP addresses. CC BY 4.0.
+- **Earlier dataset:** [Bear Builds Honeynet on Zenodo](https://doi.org/10.5281/zenodo.24705488): 372 days of traffic to one internet-facing server, 9.8M events. CC BY 4.0.
+- **Earlier write-up:** [Flowise x-request-from header sprayed without a session](https://github.com/beartester34/bearbuilds-honeynet/blob/main/docs/articles/flowise-x-request-from.md).
 
 ## How it's made
 
-- Radar items are found with [Context.dev](https://context.dev) web search, then read and summarised by a person. We never copy the original text: we link it and credit the authors. Data: [`data/radar.jsonl`](data/radar.jsonl).
-- Sensor posts are built from our honeypot data with no IP addresses or host details, published 24-48 hours after the fact, as counts only. A check ([`tools/redact_check.py`](tools/redact_check.py)) blocks anything that looks like an IP, a private hostname or a secret.
-- Everything is plain Markdown, and there's an [`llms.txt`](llms.txt) so AI assistants can read the whole thing.
+- Research for the Radar is found with [Context.dev](https://context.dev) web search, then read and summarised by a person. We link the original and credit the authors; we don't copy their text. Data: [`data/radar.jsonl`](data/radar.jsonl).
+- Honeypot data is published as counts, without IP addresses or host details. An automated check ([`tools/redact_check.py`](tools/redact_check.py)) catches common IP and secret formats; every release also gets a manual privacy review.
+- Plain Markdown everywhere, plus an [`llms.txt`](llms.txt).
 
-## Missing something?
+## Corrections and missing research
 
-Open an issue with a link to the research. Authors: if we got your work wrong, tell us and we'll fix it the same day.
+Open an issue. Authors: if we got your work wrong, tell us and we'll fix it the same day.
 
 ## About
 
@@ -41,4 +51,4 @@ Built by Sunny Raghvendra Singh, an independent blue-team researcher in Dehradun
 
 Context.dev provides my API credits through its ambassador program.
 
-Licence: summaries and posts CC BY 4.0; code MIT.
+Licence: text and data CC BY 4.0; code MIT.

@@ -2,7 +2,21 @@
 
 Honeypot studies and open datasets on attacks against AI services.
 
-4 item(s), newest first. Summaries are ours; follow the link for the original work.
+6 item(s), newest first. Summaries are ours; follow the link for the original work.
+
+### [What we learned running an LLM honeypot network](https://vectoral.com/blog/llm-honeypot-network)
+**Vectoral** · Matt Lenhard · 2026-12-05
+
+**Key number:** 426,832 requests from 11,312 IPs in four weeks; about 6% of addresses asked a model for output
+
+Fourteen decoys posing as open LiteLLM, vLLM and Ollama servers drew their first hostile request within five hours. Three quarters of requests were inventory: model lists, versions, health. Clients that did prompt mostly ran validation tests, one of them thousands of times, before any real use. Compare with our own decoys in investigations/open-ai-server.
+
+### [Agentic AI attack frameworks in the wild: what our scans and honeypots show](https://www.shadowserver.org/news/agentic-ai-attack-frameworks-in-the-wild-what-our-scans-and-honeypots-show)
+**Shadowserver** · Shadowserver Foundation · 2026-11-25
+
+**Key number:** about 4,200 exposed ARTEX-style framework instances on 23 Nov; 10,000+ honeypot events from 80+ IPs
+
+Daily scans count exposed consoles of open-source attack frameworks; honeypots show the same tools relaying traffic, hunting .env and Git files and sending old exploits. Most requests carried browser-like, often spoofed user agents. The authors warn against attributing activity by IP or country.
 
 ### [Tales of an Ollama Honeypot (Part 7): LLMjacking to fuel autonomous offensive operations with Xalgorix](https://posts.inthecyber.com/tales-of-an-ollama-honeypot-part-7-llmjacking-to-fuel-autonomous-offensive-operations-with-190dee95379d)
 **InTheCyber** · Marco Pedrinazzi · 2026-11-19

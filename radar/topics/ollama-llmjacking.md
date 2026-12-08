@@ -2,7 +2,7 @@
 
 Stolen or open model servers: who finds them and what they do with them.
 
-7 item(s), newest first. Summaries are ours; follow the link for the original work.
+8 item(s), newest first. Summaries are ours; follow the link for the original work.
 
 ### [Open by Default, Already Occupied: exposed self-hosted model servers](https://labs.cloudsecurityalliance.org/research/csa-research-note-exposed-ollama-third-party-occupation-2026/)
 **Cloud Security Alliance AI Safety Initiative** · CSA · 2026-11-30
@@ -17,6 +17,13 @@ Turns recent occupation and LLMjacking findings into guidance: treat an exposed 
 **Key number:** 4,209 of 7,675 exposed Ollama servers (54.8%) showed models left by someone else
 
 One read-only request per host to Ollama's model list was enough to show most exposed servers are already being used by strangers. Model names give it away: pulls from raw IPs and free tunnels, uncensored models, and names that embed the host's own IP. About 79% also listed cloud models that can bill a signed-in owner. The author removed 429 likely honeypots before counting.
+
+### [Your local AI server is not local: finding exposed Ollama hosts without crossing the line](https://www.sans.org/blog/your-local-ai-server-is-not-local-finding-exposed-ollama-hosts-without-crossing-line)
+**SANS Institute** · Kenneth G. Hartman · 2026-11-16
+
+**Key number:** 175,108 exposed Ollama hosts in the SentinelLABS and Censys study it cites
+
+Explains why Ollama ends up public (binding to all interfaces, Docker port mappings that skip the host firewall, no API auth) and how to check your own address space through Shodan's index without sending packets to anyone. Fixes: loopback binding, VPN or authenticating proxy, cloud-level rules.
 
 ### [LLMjacking evolved: attackers are using stolen AI compute to build offensive agentic tools](https://sysdig.com/blog/llmjacking-evolved-attackers-are-using-stolen-ai-compute-to-build-offensive-agentic-tools/)
 **Sysdig Threat Research Team** · Michael Clark · 2026-06-17
@@ -42,7 +49,7 @@ Counts internet-exposed Ollama servers by country and hosting network (AWS, Hetz
 ### [Operation Bizarre Bazaar: first attributed LLMjacking campaign with commercial marketplace monetization](https://www.pillar.security/blog/operation-bizarre-bazaar-first-attributed-llmjacking-campaign-with-commercial-marketplace-monetization)
 **Pillar Security** · Eilon Cohen, Ariel Fogel · 2026-01-28
 
-**Key number:** 35,000+ honeypot sessions in about 40 days (about 972 a day)
+**Key number:** 35,000+ honeypot sessions in about 40 days
 
 Honeypots exposed a full supply chain for stolen AI access: a scanner that finds open endpoints, a validator that tests whether the model works, and a marketplace reselling the access. A separate campaign probed MCP endpoints, which the authors read as groundwork for moving into internal systems.
 

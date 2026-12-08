@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this data or these findings, please cite them as below."
+title: "What strangers do when they find an open AI server"
+type: dataset
+authors:
+  - family-names: Singh
+    given-names: Sunny Raghvendra
+    orcid: "https://orcid.org/0009-0000-2794-9388"
+license: CC-BY-4.0
+repository-code: "https://github.com/beartester34/cooper-station"
+url: "https://cooperstation.tech"
+keywords:
+  - honeypot
+  - LLM security
+  - Ollama
+  - MCP
+  - LLMjacking
+  - threat intelligence

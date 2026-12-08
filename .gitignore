@@ -2,3 +2,5 @@ review/
 .redact-private
 data/candidates.jsonl
 __pycache__/
+review/
+PROMPT-flagship.md

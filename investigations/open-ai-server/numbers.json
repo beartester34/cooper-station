@@ -1,0 +1,230 @@
+{
+  "by_decoy": {
+    "litellm": {
+      "requests": 40021,
+      "sources": 35
+    },
+    "lmstudio": {
+      "requests": 115,
+      "sources": 25
+    },
+    "mcp": {
+      "requests": 509,
+      "sources": 324
+    },
+    "ollama": {
+      "requests": 25946,
+      "sources": 552
+    },
+    "openwebui": {
+      "requests": 7476,
+      "sources": 669
+    },
+    "vllm": {
+      "requests": 38314,
+      "sources": 149
+    }
+  },
+  "days": [
+    "2026-10-31",
+    "2026-12-07"
+  ],
+  "echo_check_top_source": 220,
+  "fact_check_top_source": {
+    "client_family": "go-http-client",
+    "fact_check_requests": 6733,
+    "model_list_requests": 12013
+  },
+  "first_day_by_decoy": {
+    "litellm": "2026-12-06",
+    "lmstudio": "2026-12-06",
+    "mcp": "2026-10-31",
+    "ollama": "2026-10-31",
+    "openwebui": "2026-10-31",
+    "vllm": "2026-12-06"
+  },
+  "key_sources": {
+    "litellm_placeholder_key": 11,
+    "other_key": 2
+  },
+  "keys_sent": {
+    "vllm:litellm_placeholder_key": 19,
+    "vllm:other_key": 2
+  },
+  "mcp_methods": {
+    "lmstudio:initialize": 10,
+    "lmstudio:notifications/initialized": 5,
+    "lmstudio:prompts/list": 5,
+    "lmstudio:resources/list": 5,
+    "lmstudio:tools/list": 5,
+    "mcp:initialize": 88,
+    "mcp:notifications/initialized": 2,
+    "mcp:prompts/list": 2,
+    "mcp:resources/list": 2,
+    "mcp:tools/list": 2,
+    "ollama:initialize": 2,
+    "ollama:tools/call": 4,
+    "openwebui:initialize": 3,
+    "vllm:initialize": 8,
+    "vllm:notifications/initialized": 5,
+    "vllm:other_jsonrpc": 1,
+    "vllm:prompts/list": 4,
+    "vllm:resources/list": 4,
+    "vllm:resources/read": 6,
+    "vllm:tools/list": 5
+  },
+  "mcp_sources_by_decoy": {
+    "litellm": 2,
+    "lmstudio": 4,
+    "mcp": 128,
+    "ollama": 6,
+    "openwebui": 90,
+    "vllm": 9
+  },
+  "openwebui_logins": {
+    "requests": 250,
+    "sources": 32
+  },
+  "prompt_classes": {
+    "arithmetic_check": {
+      "requests": 18,
+      "sources": 10
+    },
+    "code_check": {
+      "requests": 97,
+      "sources": 9
+    },
+    "code_execution_request": {
+      "requests": 2,
+      "sources": 1
+    },
+    "echo_check": {
+      "requests": 232,
+      "sources": 12
+    },
+    "fact_check": {
+      "requests": 6736,
+      "sources": 3
+    },
+    "identity_check": {
+      "requests": 4,
+      "sources": 1
+    },
+    "memory_check": {
+      "requests": 62,
+      "sources": 4
+    },
+    "no_text": {
+      "requests": 2,
+      "sources": 1
+    },
+    "other_short": {
+      "requests": 3,
+      "sources": 2
+    },
+    "single_word_or_hello": {
+      "requests": 78,
+      "sources": 16
+    },
+    "string_check": {
+      "requests": 22,
+      "sources": 4
+    },
+    "tool_call_check": {
+      "requests": 5,
+      "sources": 2
+    }
+  },
+  "prompt_share_by_decoy_pct": {
+    "litellm": 0.0,
+    "lmstudio": 0.0,
+    "mcp": 0.0,
+    "ollama": 7.8,
+    "openwebui": 0.3,
+    "vllm": 1.3
+  },
+  "requests": 112381,
+  "route_share_pct": {
+    "litellm": {
+      "ai_routes": 3.0,
+      "model_list": 0.7,
+      "other_paths": 51.4,
+      "secret_files": 39.3
+    },
+    "lmstudio": {
+      "ai_routes": 40.9,
+      "model_list": 0.0,
+      "other_paths": 21.7,
+      "secret_files": 0.0
+    },
+    "mcp": {
+      "ai_routes": 36.7,
+      "model_list": 0.0,
+      "other_paths": 22.4,
+      "secret_files": 0.0
+    },
+    "ollama": {
+      "ai_routes": 93.2,
+      "model_list": 64.1,
+      "other_paths": 3.8,
+      "secret_files": 0.5
+    },
+    "openwebui": {
+      "ai_routes": 3.5,
+      "model_list": 0.9,
+      "other_paths": 66.7,
+      "secret_files": 3.3
+    },
+    "vllm": {
+      "ai_routes": 3.0,
+      "model_list": 0.6,
+      "other_paths": 51.7,
+      "secret_files": 38.5
+    }
+  },
+  "sources": 1572,
+  "sources_by_behaviour": {
+    "admin": 108,
+    "key": 13,
+    "litellm_key": 11,
+    "mcp": 228,
+    "mcp_tools_call": 1,
+    "mcp_tools_list": 11,
+    "no_text": 1,
+    "nontest": 3,
+    "ollama_admin": 22,
+    "prompt": 47,
+    "recon": 209,
+    "secrets": 130,
+    "test": 44,
+    "webui_login": 32
+  },
+  "sources_by_client_family": {
+    "browser-like": 977,
+    "censys": 7,
+    "curl": 65,
+    "empty": 503,
+    "go-http-client": 183,
+    "node": 3,
+    "ollama-client": 6,
+    "other": 139,
+    "python-aiohttp": 2,
+    "python-httpx": 8,
+    "python-requests": 22,
+    "python-urllib": 12,
+    "zgrab": 12
+  },
+  "sources_on_2plus_decoys": 142,
+  "sources_only_tests": 43,
+  "vllm_litellm": {
+    "litellm": {
+      "top1_pct": 79.0,
+      "top5_pct": 96.5
+    },
+    "requests": 78335,
+    "vllm": {
+      "top1_pct": 78.9,
+      "top5_pct": 95.6
+    }
+  }
+}

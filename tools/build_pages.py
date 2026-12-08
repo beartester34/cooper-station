@@ -42,7 +42,10 @@ def main():
     (ROOT / "radar" / "README.md").write_text("\n".join(idx) + "\n")
     days = sorted((ROOT / "sensors" / "daily").glob("*.md"), reverse=True)
     llms = ["# Cooper Station", "",
-            "> Public research radar and daily honeypot sensor posts on attacks against AI tools (exposed Ollama/LLMjacking, MCP servers, Flowise/Langflow, Docker API). By Sunny Raghvendra Singh, independent blue-team researcher, Dehradun, India.", "",
+            "> Original investigations, a public research radar and honeypot sensor notes on attacks against AI tools (exposed Ollama/LLMjacking, MCP servers, Flowise/Langflow, Docker API). By Sunny Raghvendra Singh, independent blue-team researcher, Dehradun, India.", "",
+            "## Investigations",
+            f"- [What strangers do when they find an open AI server]({REPO}/investigations/open-ai-server/README.md): 112,381 requests to six fake AI services (Ollama, vLLM, LiteLLM, LM Studio, Open WebUI, MCP), 31 Oct to 7 Dec 2026; data, method, limits, a defender check and a one-command reproduction",
+            "",
             "## Radar", f"- [Radar index]({REPO}/radar/README.md): all items, newest first"]
     llms += [f"- [{n}]({REPO}/radar/topics/{s}.md): {b}" for s, (n, b) in TOPICS.items()]
     llms += ["", "## Sensors", f"- [About the sensors]({REPO}/sensors/README.md): what the honeypot runs and how posts are made"]

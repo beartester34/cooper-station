@@ -13,7 +13,7 @@ Short posts from our own honeypot: a single internet-facing server running fake 
 - Source IP addresses, or anything that identifies the honeypot itself.
 - Raw requests that would let someone fingerprint the traps.
 
-Posts go out 24-48 hours after the day they describe, and every post passes [`tools/redact_check.py`](../tools/redact_check.py) before it's published.
+Posts go out at most weekly, plus a short note when something new shows up, always some days after the events they describe. Every post passes [`tools/redact_check.py`](../tools/redact_check.py) before it's published.
 
 ## Full data
 
