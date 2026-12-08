@@ -6,6 +6,8 @@ authors:
   - family-names: Singh
     given-names: Sunny Raghvendra
     orcid: "https://orcid.org/0009-0000-2794-9388"
+date-released: "2026-12-08"
+version: "v1.0-open-ai-server"
 license: CC-BY-4.0
 repository-code: "https://github.com/beartester34/cooper-station"
 url: "https://cooperstation.tech"
